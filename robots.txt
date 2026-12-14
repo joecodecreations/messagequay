@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://messagequay.firmbinder.com/sitemap.xml

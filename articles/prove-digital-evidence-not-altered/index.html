@@ -1,0 +1,87 @@
+<!doctype html><html lang="en"><head>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/6sYhnz/I++2wSleiGIfelb9iZ4w233R+DGv3eIwYJ8=' https://www.googletagmanager.com; script-src-attr 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://app.courtbriefly.com https://www.google-analytics.com https://region1.google-analytics.com https://www.googletagmanager.com; object-src 'none'; base-uri 'none'; form-action 'self' https://app.custodycommander.com https://app.courtbriefly.com; frame-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>“That’s Fake”: How to Prove Digital Evidence Hasn’t Been Altered | MessageQuay</title><meta name="description" content="How to prove digital evidence hasn’t been altered: keep originals, record metadata and hash values, log every capture, and back up texts and photos for court."><link rel="canonical" href="https://custodycommander.com/articles/prove-digital-evidence-not-altered/"><meta property="og:title" content="“That’s Fake”: How to Prove Digital Evidence Hasn’t Been Altered | MessageQuay"><meta property="og:description" content="How to prove digital evidence hasn’t been altered: keep originals, record metadata and hash values, log every capture, and back up texts and photos for court."><meta property="og:url" content="https://messagequay.firmbinder.com/articles/prove-digital-evidence-not-altered/"><meta property="og:image" content="https://messagequay.firmbinder.com/icon.png"><meta property="og:type" content="website"><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/styles.css"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "\u201cThat\u2019s Fake\u201d: How to Prove Digital Evidence Hasn\u2019t Been Altered", "description": "How to prove digital evidence hasn\u2019t been altered: keep originals, record metadata and hash values, log every capture, and back up texts and photos for court.", "author": {"@type": "Organization", "name": "Custody Commander"}, "publisher": {"@type": "Organization", "name": "Firmbinder LLC"}, "isBasedOn": "https://custodycommander.com/articles/prove-digital-evidence-not-altered/", "mainEntityOfPage": "https://custodycommander.com/articles/prove-digital-evidence-not-altered/"}</script><script defer src="/analytics.js"></script></head><body style="--accent:#3D5CD9;--wash:#e7eee9"><div class="wrap"><nav><a class="logo" href="/"><img src="/icon.png" width="44" height="44" alt="">MessageQuay</a><div class="navlinks"><a href="/articles/">Resource library</a><a href="/#faq">Questions</a><a href="https://firmbinder.com/">Firmbinder LLC</a></div><div class="store-links" aria-label="Store availability"><span>Apple App Store · Coming soon</span><span>Google Play · Coming soon</span></div></nav><main><article class="reading"><h1>“That’s Fake”: How to Prove Digital Evidence Hasn’t Been Altered</h1><p class="source-note">From the Custody Commander educational library, published by Firmbinder LLC. <a href="https://custodycommander.com/articles/prove-digital-evidence-not-altered/">Read the original article and its latest updates</a>. References to Custody Commander describe the full product, not the upcoming MessageQuay app.</p>
+<p>You hand over a screenshot and the other side says, “That’s fake. Anyone can edit a screenshot.” It’s one of the most common objections in family court, and it can rattle you even when every pixel is real. If you’re trying to figure out how to prove digital evidence hasn’t been altered, the honest answer is that no single trick does it. You build proof in layers.</p>
+<p>This guide shows each layer the manual way, using free tools already on your phone and computer: preserving originals, reading metadata, calculating hash values, keeping a capture log, and finding corroboration. Then it shows a faster way to handle the busywork. Rules about authenticating evidence vary by state and by judge, so treat this as how it generally works and check your local rules.</p>
+
+<h2>What does it take to prove digital evidence hasn’t been altered?</h2>
+<p>It means showing two things: that the file is the original or a faithful copy, and that it hasn’t changed since you captured it. Courts generally call the broader question authentication, meaning the evidence is what you say it is. The narrower question, whether a file has changed, is often called digital evidence integrity.</p>
+<p>In many courts the first step is modest. Someone with personal knowledge, often you, testifies about what the item is and how it was captured. If the other side challenges it, the judge weighs the whole picture. Each layer below adds weight, and each one has limits.</p>
+<table>
+<thead><tr><th>Layer</th><th>What it helps show</th><th>What it can’t show</th></tr></thead>
+<tbody>
+<tr><td>Original file</td><td>Nothing was cropped, filtered or re-saved</td><td>That the content was genuine to begin with</td></tr>
+<tr><td>Metadata</td><td>When and on what device a file was created</td><td>Much on its own; it can be edited or stripped</td></tr>
+<tr><td>Hash value</td><td>The file is identical to when it was hashed</td><td>Anything that happened before the hash</td></tr>
+<tr><td>Capture log</td><td>Who captured what, when and how</td><td>Only as strong as your consistency</td></tr>
+<tr><td>Corroboration</td><td>Other sources match your version</td><td>Nothing alone; it supports the rest</td></tr>
+</tbody>
+</table>
+
+<h2>Step 1: How do you preserve the original file?</h2>
+<p>Leave the original exactly as it is and do all your marking up on a copy. Most “altered evidence” arguments start with a cropped, highlighted or re-saved image.</p>
+<ul class="checklist">
+<li><strong>Don’t edit the original.</strong> No cropping, arrows, highlights, filters or “enhance” buttons. Duplicate the file and annotate the duplicate.</li>
+<li><strong>Keep the source.</strong> A screenshot is a picture of a conversation that still lives on your phone. Keep the thread, and keep the phone. If you replace your phone, store the old one safely.</li>
+<li><strong>Move files without compressing them.</strong> Messaging and social media apps often shrink photos and strip details. Use a cable, or a backup or transfer method set to keep full-size originals.</li>
+<li><strong>Export whole conversations.</strong> A complete thread export is much harder to dispute than a handful of screenshots.</li>
+</ul>
+
+<h2>Step 2: How do you record a file’s metadata?</h2>
+<p>Metadata is the information stored with a file, such as when it was created and by what device. Write it down when you first save the file, before anything can change it.</p>
+<ul>
+<li><strong>iPhone photos:</strong> open the photo and swipe up, or tap the info button, to see the date, time and often the camera details.</li>
+<li><strong>Android photos:</strong> in most gallery apps, swipe up on the photo or open the menu and choose Details.</li>
+<li><strong>Windows:</strong> right-click the file, choose Properties, then the Details tab.</li>
+<li><strong>Mac:</strong> select the file in Finder and choose Get Info, or open an image in Preview and use Tools, then Show Inspector.</li>
+</ul>
+<aside class="caution"><p><strong>Watch out:</strong> A screenshot’s metadata shows when the screenshot was taken, not when the message was sent. And the clock in the status bar at the top of a screenshot is the time you took it. Don’t let either be mistaken for the message time.</p></aside>
+<p>Metadata isn’t proof by itself, because it can be edited and many apps remove it. It’s one more consistent detail in your record.</p>
+
+<h2>Step 3: How do you calculate a hash value yourself?</h2>
+<p>A hash value is a fingerprint calculated from a file’s exact contents. SHA-256 is a common standard. Change one pixel and the fingerprint changes completely, so a matching hash later shows the file hasn’t changed since you recorded it.</p>
+<p>Both Windows and Mac can calculate one for free:</p>
+<div class="example"><p class="example-label">Commands</p><p><strong>Windows (PowerShell):</strong> Get-FileHash "C:\Evidence\IMG_1234.PNG" (it uses SHA-256 by default)</p><p><strong>Windows (Command Prompt):</strong> certutil -hashfile "C:\Evidence\IMG_1234.PNG" SHA256</p><p><strong>Mac (Terminal):</strong> type shasum -a 256 followed by a space, drag the file into the window, and press Return</p></div>
+<p>Copy the long result into your log next to the file name and the date. Hash each file as soon as you save it. A hash recorded months later only proves the file hasn’t changed since then.</p>
+<aside class="tip"><p><strong>Tip:</strong> Some people email their hash list to themselves each time they update it. The email provider’s timestamp gives you an outside, dated copy of what the list said and when.</p></aside>
+<p>For more on how these fingerprints work, see our guide to <a href="https://custodycommander.com/articles/sha-256-hash-evidence-family-court/">SHA-256 hashes for family court evidence</a>.</p>
+
+<h2>Step 4: What goes in a capture log?</h2>
+<p>A capture log is a running record of every piece of digital evidence: what it is, where it came from, when and how you saved it, and where the original is now. It turns “did you edit this?” into a question you can answer line by line.</p>
+<div class="example"><p class="example-label">Sample capture log entry</p><p>Captured Mar. 3, 2026, 9:12 p.m. | Screenshots 1–4 of text thread with [other parent], messages dated Mar. 1–2 | Taken on my iPhone with the side and volume buttons | Files IMG_2201 to IMG_2204, moved to my laptop by cable Mar. 3 | SHA-256 recorded for each | Originals in “Evidence/Originals,” backup on external drive | Thread still on my phone.</p></div>
+<p>Do this for every file, every time. That’s the part that wears people down. For forty files, hashing each one, noting its metadata and writing a log entry can easily eat an evening, and every new screenshot means doing it again.</p>
+
+<h2>Step 5: How do you corroborate evidence that’s challenged?</h2>
+<p>Show that other sources line up with yours. Corroboration is often what settles an authenticity dispute, because a fake would have to be consistent with everything else.</p>
+<ul>
+<li><strong>The other person’s own copy.</strong> They have the same conversation on their device. Court procedures for requesting it vary, so ask about your options locally.</li>
+<li><strong>Provider records.</strong> Carrier records usually show the dates, times and numbers of texts and calls, though generally not their content. They often require a subpoena.</li>
+<li><strong>Replies and later events.</strong> A reply that responds to your message, or a pickup that changed the way the message said it would, fits only if the message was real.</li>
+<li><strong>Witnesses.</strong> Someone who saw the message on your phone, or saw the event in a photo, can confirm it.</li>
+<li><strong>A forensic examiner.</strong> In serious disputes, a professional can examine a device. It costs money, so talk it through with a lawyer first.</li>
+</ul>
+<p>Texts raise their own questions, which our guide on <a href="https://custodycommander.com/articles/prove-text-message-is-real/">how to prove a text message is real</a> covers in detail.</p>
+
+<h2>The easy way: let Evidence Helper do the busywork</h2>
+<p>The manual method works, but hashing, logging and filing each item by hand is slow and easy to get inconsistent. <a href="https://custodycommander.com/evidence-helper.html">Evidence Helper</a> does the record-keeping as you upload.</p>
+<ol class="step-list">
+<li><strong>Upload originals.</strong> Drag and drop, bulk-upload a folder, or use your phone’s camera. iPhone HEIC photos are normalized for viewing, and the originals are preserved untouched and hashed.</li>
+<li><strong>Add the context.</strong> Set the date each item happened, add a description, tag it, give it a priority, and map it to the issues in your case.</li>
+<li><strong>Search everything.</strong> AI-assisted text extraction reads screenshots for you to review and correct, so full-text search finds words inside images.</li>
+<li><strong>Export.</strong> One click produces an exhibit-numbered, case-captioned PDF listing each file’s SHA-256, built from your records with no AI, plus an Evidence Index and a Case Bundle zip.</li>
+</ol>
+<p>Be clear about what this does and doesn’t do. It records that a file hasn’t changed since you uploaded it; your testimony and corroboration still show it was genuine to begin with. So upload as soon as you capture. You can start on the free plan with no card, or try Full Suite free for 3 days (card required; cancel before it ends and you pay nothing).</p>
+<p class="cta-inline"><a href="#signup">Try Evidence Helper free</a></p>
+
+<h2>What makes digital evidence look altered?</h2>
+<p>Small, innocent choices can make honest evidence look suspicious. Avoid these, and if you’ve already done one, explain it plainly rather than hoping no one notices. Screenshots get challenged most often, so see our guide on <a href="https://custodycommander.com/articles/authenticate-screenshot-for-court/">how to authenticate a screenshot for court</a>.</p>
+<ul>
+<li>Cropping out the name, phone number or date</li>
+<li>Highlighting or drawing on the only copy you have</li>
+<li>Showing a few messages with obvious gaps in between</li>
+<li>Screenshots of screenshots, or photos of a screen without explanation</li>
+<li>Deleting the conversation after taking screenshots</li>
+<li>Converting or re-saving files without keeping the original</li>
+</ul>
+<p>If the other side is pressing hard on authenticity, a consultation with a licensed attorney where you live can help you understand what your court will expect.</p>
+</article></main><footer><span>© 2026 Firmbinder LLC. Educational information. Not legal advice.</span><a href="https://custodycommander.com/privacy.html">Privacy</a><a href="https://custodycommander.com/terms.html">Terms</a><a href="https://firmbinder.com/#contact">Support</a><a href="https://app.custodycommander.com/delete-account">Account deletion</a></footer></div></body></html>
