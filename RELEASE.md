@@ -1,3 +1,7 @@
-# 1.0.0 — Prepared product website
+# 1.0.1 — search verification preparation
 
-Coming-soon app landing page, header store availability, planned pricing and same-account details; 100 attributed Custody Commander educational articles with original canonicals, resource directory, sitemap, robots, structured data and llms.txt / llm.txt. Uses existing Firmbinder GA4 property, respecting GPC and opt-out. No active store buttons until verified listings exist. DNS, HTTPS, Search Console and store publication remain pending.
+Before: Pages build published with coming-soon landing page and 100 attributed guides.
+After: Google ownership verification file added; GA4 excluded from local previews. Search Console URL-prefix property created but verification and sitemap submission await DNS/HTTPS.
+
+No signup, subscription or download CTA enabled. No customer data or credentials included.
+Rollback: git checkout v1.0.0, review, then revert the change and redeploy.
